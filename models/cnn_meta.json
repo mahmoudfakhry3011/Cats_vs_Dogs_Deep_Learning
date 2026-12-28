@@ -1,0 +1,41 @@
+{
+  "model": "cnn",
+  "display_name": "CNN (from scratch)",
+  "architecture": "SimpleCNN (3 conv blocks 32/64/128 + FC 32768->256->2, dropout 0.5)",
+  "img_size": 128,
+  "mean": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "std": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "class_to_idx": {
+    "Cat": 0,
+    "Dog": 1
+  },
+  "classes": [
+    "Cat",
+    "Dog"
+  ],
+  "epochs": 10,
+  "batch_size": 32,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "criterion": "CrossEntropyLoss",
+  "seed": 42,
+  "best_val_acc": 0.8649946638207043,
+  "best_epoch": 10,
+  "train_size": 17498,
+  "val_size": 3748,
+  "checkpoint": "D:\\Cats_vs_Dogs_storage\\models\\cnn_model.pth",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce MX450",
+  "python": "3.13.14",
+  "torch": "2.14.1+cu126",
+  "torchvision": "0.29.1+cu126",
+  "updated_at": "2026-12-26T16:47:46+00:00"
+}

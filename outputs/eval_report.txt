@@ -1,0 +1,51 @@
+Cats vs Dogs - evaluation report
+evaluated_at: 2026-12-26T18:05:38+00:00
+device: cuda (NVIDIA GeForce MX450)
+torch: 2.14.1+cu126 | torchvision: 0.29.1+cu126
+test dir: D:\Cats_vs_Dogs_storage\data\test
+class_to_idx: {'Cat': 0, 'Dog': 1}
+
+===== CNN on test =====
+checkpoint: D:\Cats_vs_Dogs_storage\models\cnn_model.pth
+best validation accuracy (from history): 0.864995 (epoch 10)
+eval batch size: 32   test images: 3752   time: 35.0s
+accuracy: 0.8667
+precision (macro / weighted): 0.8704 / 0.8704
+recall    (macro / weighted): 0.8667 / 0.8667
+f1-score  (macro / weighted): 0.8664 / 0.8664
+              precision    recall  f1-score   support
+
+         Cat     0.8337    0.9163    0.8730      1876
+         Dog     0.9071    0.8172    0.8598      1876
+
+    accuracy                         0.8667      3752
+   macro avg     0.8704    0.8667    0.8664      3752
+weighted avg     0.8704    0.8667    0.8664      3752
+confusion matrix (['Cat', 'Dog']):
+[[1719  157]
+ [ 343 1533]]
+
+===== VGG16 on test =====
+checkpoint: D:\Cats_vs_Dogs_storage\models\vgg_model.pth
+best validation accuracy (from history): 0.988794 (epoch 4)
+eval batch size: 8   test images: 3752   time: 229.9s
+accuracy: 0.9867
+precision (macro / weighted): 0.9867 / 0.9867
+recall    (macro / weighted): 0.9867 / 0.9867
+f1-score  (macro / weighted): 0.9867 / 0.9867
+              precision    recall  f1-score   support
+
+         Cat     0.9898    0.9835    0.9866      1876
+         Dog     0.9836    0.9899    0.9867      1876
+
+    accuracy                         0.9867      3752
+   macro avg     0.9867    0.9867    0.9867      3752
+weighted avg     0.9867    0.9867    0.9867      3752
+confusion matrix (['Cat', 'Dog']):
+[[1845   31]
+ [  19 1857]]
+
+===== COMPARISON =====
+CNN accuracy: 0.8667 | VGG16 accuracy: 0.9867 | gap (VGG16 - CNN): +0.1199
+FINAL: CNN 0.8667 | VGG16 0.9867
+

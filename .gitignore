@@ -1,0 +1,75 @@
+# ---------------------------------------------------------------------------
+# Cats vs Dogs — Deep Learning
+# Files kept out of Git. Tracked on purpose: README.md, requirements.txt,
+# .streamlit/config.toml, scripts/ (all *.py), screenshots/, sample_images/,
+# outputs/ (charts, histories, metrics, report, manifest) and models/*_meta.json.
+# ---------------------------------------------------------------------------
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Datasets (downloaded/prepared by scripts/prepare_data.py; ~2.4 GB)
+/data/
+/data_*/
+/data-*/
+PetImages/
+kagglecatsanddogs_5340.zip
+*.zip
+
+# Training / download caches (normally kept under CATS_DOGS_STORAGE)
+torch_cache/
+pip_cache/
+.cache/
+
+# Model checkpoints
+# cnn_model.pth and vgg_model.pth are distributed through GitHub Releases.
+# *_last.pth are training-resume files and are never published.
+*.pth
+*.pt
+*.ckpt
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Local environment files and secrets (never commit)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+
+# Locally generated Word report (may contain machine-specific paths;
+# regenerate with scripts/build_report.py if needed) and Word lock files
+Cats_vs_Dogs_Graduation_Report.docx
+~$*.docx
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/

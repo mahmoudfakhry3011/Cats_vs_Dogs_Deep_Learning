@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-12-26T16:48:27+00:00",
+  "seed": 42,
+  "archive": {
+    "path": "D:\\Cats_vs_Dogs_storage\\data\\raw\\kagglecatsanddogs_5340.zip",
+    "size_bytes": 824887076,
+    "url": "https://download.microsoft.com/download/3/E/1/3E1C3F21-ECDB-4869-8368-6DEBA77B919F/kagglecatsanddogs_5340.zip"
+  },
+  "extracted_dir": "D:\\Cats_vs_Dogs_storage\\data\\raw\\PetImages",
+  "raw_image_files": {
+    "Cat": 12500,
+    "Dog": 12500
+  },
+  "non_image_files_ignored": [
+    "Cat/Thumbs.db",
+    "Dog/Thumbs.db"
+  ],
+  "known_problematic_images": {
+    "Cat/666.jpg": "detected and removed",
+    "Dog/11702.jpg": "detected and removed"
+  },
+  "invalid_count": 2,
+  "invalid_images": [
+    {
+      "class": "Cat",
+      "file": "666.jpg",
+      "reason": "empty file (0 bytes)"
+    },
+    {
+      "class": "Dog",
+      "file": "11702.jpg",
+      "reason": "empty file (0 bytes)"
+    }
+  ],
+  "usable": {
+    "Cat": 12499,
+    "Dog": 12499,
+    "total": 24998
+  },
+  "splits": {
+    "train": {
+      "Cat": 8749,
+      "Dog": 8749,
+      "total": 17498
+    },
+    "val": {
+      "Cat": 1874,
+      "Dog": 1874,
+      "total": 3748
+    },
+    "test": {
+      "Cat": 1876,
+      "Dog": 1876,
+      "total": 3752
+    }
+  },
+  "split_percentages": {
+    "train": 69.998,
+    "val": 14.993,
+    "test": 15.009
+  },
+  "split_ratios_target": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "class_to_idx": {
+    "Cat": 0,
+    "Dog": 1
+  },
+  "leakage_check": {
+    "disjoint": true,
+    "covers_all_usable": true,
+    "unique_source_images": 24998,
+    "note": "Each source image is assigned to exactly one split; stratified per class."
+  },
+  "split_list_sha256": {
+    "train": {
+      "Cat": "82720b965846391ed095554571fca68a43a738ccd04054b5ceb25692f7f74fad",
+      "Dog": "fe3145eab5f7f264998ac15f6421ec48fdc59bd88b18ad1ae74e8229d16430da"
+    },
+    "val": {
+      "Cat": "82c59e7b67c64c5a95f1e5ccf77460b97b1fcd02569193bcba640468f0c59faa",
+      "Dog": "3d45ef7cebd98e864b3bbd029396b6f4b02cff5b925b365ad66e69f6f4206275"
+    },
+    "test": {
+      "Cat": "4ada35bd0b8b90dc261b61fa99c72b4f03bcb36b0f5ef281d476983744087486",
+      "Dog": "b2cde9d3a86e15e8ab8c7a9caab0b22527d595a036c6e897527bf06c9624ad5c"
+    }
+  },
+  "split_dir": "D:\\Cats_vs_Dogs_storage\\data"
+}

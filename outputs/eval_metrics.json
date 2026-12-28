@@ -1,0 +1,203 @@
+{
+  "evaluated_at": "2026-12-26T18:05:38+00:00",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce MX450",
+  "python": "3.13.14",
+  "torch": "2.14.1+cu126",
+  "torchvision": "0.29.1+cu126",
+  "test_dir": "D:\\Cats_vs_Dogs_storage\\data\\test",
+  "class_to_idx": {
+    "Cat": 0,
+    "Dog": 1
+  },
+  "classes": [
+    "Cat",
+    "Dog"
+  ],
+  "class_order_verified": true,
+  "class_order_checks": {
+    "train": [
+      "Cat",
+      "Dog"
+    ],
+    "val": [
+      "Cat",
+      "Dog"
+    ],
+    "test": [
+      "Cat",
+      "Dog"
+    ],
+    "cnn_meta": {
+      "Cat": 0,
+      "Dog": 1
+    },
+    "vgg16_meta": {
+      "Cat": 0,
+      "Dog": 1
+    }
+  },
+  "models": {
+    "cnn": {
+      "display_name": "CNN",
+      "checkpoint": "D:\\Cats_vs_Dogs_storage\\models\\cnn_model.pth",
+      "checkpoint_size_bytes": 33935205,
+      "history_path": "D:\\Cats_vs_Dogs_storage\\outputs\\cnn_history.json",
+      "best_val_acc": 0.864995,
+      "best_val_acc_epoch": 10,
+      "eval_batch_size": 32,
+      "test_images": 3752,
+      "accuracy": 0.866738,
+      "precision_macro": 0.870379,
+      "recall_macro": 0.866738,
+      "f1_macro": 0.866409,
+      "precision_weighted": 0.870379,
+      "recall_weighted": 0.866738,
+      "f1_weighted": 0.866409,
+      "per_class": {
+        "Cat": {
+          "precision": 0.833657,
+          "recall": 0.916311,
+          "f1_score": 0.873032,
+          "support": 1876
+        },
+        "Dog": {
+          "precision": 0.907101,
+          "recall": 0.817164,
+          "f1_score": 0.859787,
+          "support": 1876
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Cat",
+          "Dog"
+        ],
+        "matrix": [
+          [
+            1719,
+            157
+          ],
+          [
+            343,
+            1533
+          ]
+        ]
+      },
+      "classification_report": {
+        "Cat": {
+          "precision": 0.8336566440349176,
+          "recall": 0.9163113006396588,
+          "f1-score": 0.8730319959370239,
+          "support": 1876.0
+        },
+        "Dog": {
+          "precision": 0.9071005917159763,
+          "recall": 0.8171641791044776,
+          "f1-score": 0.8597868760515984,
+          "support": 1876.0
+        },
+        "accuracy": 0.8667377398720683,
+        "macro avg": {
+          "precision": 0.8703786178754469,
+          "recall": 0.8667377398720681,
+          "f1-score": 0.8664094359943111,
+          "support": 3752.0
+        },
+        "weighted avg": {
+          "precision": 0.870378617875447,
+          "recall": 0.8667377398720683,
+          "f1-score": 0.8664094359943112,
+          "support": 3752.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n         Cat     0.8337    0.9163    0.8730      1876\n         Dog     0.9071    0.8172    0.8598      1876\n\n    accuracy                         0.8667      3752\n   macro avg     0.8704    0.8667    0.8664      3752\nweighted avg     0.8704    0.8667    0.8664      3752\n"
+    },
+    "vgg16": {
+      "display_name": "VGG16",
+      "checkpoint": "D:\\Cats_vs_Dogs_storage\\models\\vgg_model.pth",
+      "checkpoint_size_bytes": 84563425,
+      "history_path": "D:\\Cats_vs_Dogs_storage\\outputs\\vgg_history.json",
+      "best_val_acc": 0.988794,
+      "best_val_acc_epoch": 4,
+      "eval_batch_size": 8,
+      "test_images": 3752,
+      "accuracy": 0.986674,
+      "precision_macro": 0.986694,
+      "recall_macro": 0.986674,
+      "f1_macro": 0.986674,
+      "precision_weighted": 0.986694,
+      "recall_weighted": 0.986674,
+      "f1_weighted": 0.986674,
+      "per_class": {
+        "Cat": {
+          "precision": 0.989807,
+          "recall": 0.983475,
+          "f1_score": 0.986631,
+          "support": 1876
+        },
+        "Dog": {
+          "precision": 0.983581,
+          "recall": 0.989872,
+          "f1_score": 0.986716,
+          "support": 1876
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Cat",
+          "Dog"
+        ],
+        "matrix": [
+          [
+            1845,
+            31
+          ],
+          [
+            19,
+            1857
+          ]
+        ]
+      },
+      "classification_report": {
+        "Cat": {
+          "precision": 0.9898068669527897,
+          "recall": 0.9834754797441365,
+          "f1-score": 0.9866310160427807,
+          "support": 1876.0
+        },
+        "Dog": {
+          "precision": 0.9835805084745762,
+          "recall": 0.9898720682302772,
+          "f1-score": 0.9867162592986185,
+          "support": 1876.0
+        },
+        "accuracy": 0.9866737739872068,
+        "macro avg": {
+          "precision": 0.9866936877136829,
+          "recall": 0.9866737739872069,
+          "f1-score": 0.9866736376706996,
+          "support": 3752.0
+        },
+        "weighted avg": {
+          "precision": 0.986693687713683,
+          "recall": 0.9866737739872068,
+          "f1-score": 0.9866736376706996,
+          "support": 3752.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n         Cat     0.9898    0.9835    0.9866      1876\n         Dog     0.9836    0.9899    0.9867      1876\n\n    accuracy                         0.9867      3752\n   macro avg     0.9867    0.9867    0.9867      3752\nweighted avg     0.9867    0.9867    0.9867      3752\n"
+    }
+  },
+  "comparison": {
+    "cnn_accuracy": 0.866738,
+    "vgg16_accuracy": 0.986674,
+    "accuracy_gap_vgg16_minus_cnn": 0.119936,
+    "chart": "D:\\Cats_vs_Dogs_storage\\outputs\\comparison.png"
+  },
+  "errors": [],
+  "evaluation_seconds": {
+    "cnn": 35.01,
+    "vgg16": 229.93
+  }
+}

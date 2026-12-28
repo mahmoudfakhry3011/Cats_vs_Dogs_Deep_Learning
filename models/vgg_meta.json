@@ -1,0 +1,45 @@
+{
+  "model": "vgg16",
+  "display_name": "VGG16 (transfer learning)",
+  "architecture": "torchvision vgg16 (frozen ImageNet features) + classifier 512*7*7->256->2, dropout 0.5",
+  "transfer_learning": "feature extraction (model.features frozen, only classifier trained)",
+  "pretrained_weights": "torchvision VGG16_Weights.IMAGENET1K_V1",
+  "img_size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "class_to_idx": {
+    "Cat": 0,
+    "Dog": 1
+  },
+  "classes": [
+    "Cat",
+    "Dog"
+  ],
+  "epochs": 5,
+  "batch_size": 4,
+  "trainable_params": 6423298,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "criterion": "CrossEntropyLoss",
+  "seed": 42,
+  "best_val_acc": 0.9887940234791889,
+  "best_epoch": 4,
+  "train_size": 17498,
+  "val_size": 3748,
+  "checkpoint": "D:\\Cats_vs_Dogs_storage\\models\\vgg_model.pth",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce MX450",
+  "python": "3.13.14",
+  "torch": "2.14.1+cu126",
+  "torchvision": "0.29.1+cu126",
+  "torch_home": "D:\\Cats_vs_Dogs_storage\\torch_cache",
+  "updated_at": "2026-12-26T17:27:30+00:00"
+}
